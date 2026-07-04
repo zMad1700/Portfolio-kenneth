@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback — Kenneth Lance Jorolan</title>
+<link rel="stylesheet" href="style.css">
+<script src="auth.js" defer></script>
+</head>
+<body>
+
+<nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="contact.html">Contact</a>
+    <a href="feedback.html" class="active" aria-current="page">Feedback</a>
+    <button id="logoutButton" class="nav-logout" type="button">Logout</button>
+    <button id="registeredListButton" class="registered-list-toggle" type="button" aria-label="View registered users">&#128101;</button>
+    <div class="settings-menu">
+        <button class="settings-toggle" type="button" aria-label="Open settings" aria-expanded="false">&#9881;</button>
+        <div class="settings-panel">
+            <label class="settings-row">
+                <span>Dark Mode</span>
+                <input type="checkbox" id="darkModeToggle" checked>
+            </label>
+            <div class="settings-group">
+                <span class="settings-title">Change Color</span>
+                <div class="color-options">
+                    <button type="button" class="color-choice purple active" data-theme="purple" aria-label="Purple theme"></button>
+                    <button type="button" class="color-choice blue" data-theme="blue" aria-label="Blue theme"></button>
+                    <button type="button" class="color-choice pink" data-theme="pink" aria-label="Pink theme"></button>
+                    <button type="button" class="color-choice green" data-theme="green" aria-label="Green theme"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+
+    <div class="page-hero">
+        <h1 class="page-hero-title">Feedback</h1>
+        <p class="page-hero-sub">Help me improve this portfolio by sharing your thoughts</p>
+    </div>
+
+    <div class="card">
+
+        <p class="form-instructions">
+            <strong>Instructions:</strong> Please fill out the form below completely and honestly.
+            Fields marked with <span class="required">*</span> are required. Your feedback helps
+            improve future versions of this site.
+        </p>
+
+        <form id="feedbackForm">
+
+            <div class="form-group">
+                <label for="fullname">Full Name <span class="required">*</span></label>
+                <input type="text" id="fullname" name="fullname" placeholder="Juan Dela Cruz" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="juan@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contact">Contact Number
+                    <span class="hint">Optional — format: 09XXXXXXXXX</span>
+                </label>
+                <input type="tel" id="contact" name="contact" pattern="09[0-9]{9}" placeholder="09100316685">
+            </div>
+
+            <div class="form-group">
+                <label for="rating">Overall Rating <span class="required">*</span></label>
+                <select id="rating" name="rating" required>
+                    <option value="" disabled selected>— Select a rating —</option>
+                    <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                    <option value="4">⭐⭐⭐⭐ Good</option>
+                    <option value="3">⭐⭐⭐ Average</option>
+                    <option value="2">⭐⭐ Poor</option>
+                    <option value="1">⭐ Very Poor</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Would you recommend this site to others? <span class="required">*</span></label>
+                <div class="option-group">
+                    <label><input type="radio" name="recommend" value="yes" required> Yes</label>
+                    <label><input type="radio" name="recommend" value="no"> No</label>
+                    <label><input type="radio" name="recommend" value="maybe"> Maybe</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Which areas need the most improvement?
+                    <span class="hint">Select all that apply</span>
+                </label>
+                <div class="option-group">
+                    <label><input type="checkbox" name="improve" value="design"> Design</label>
+                    <label><input type="checkbox" name="improve" value="content"> Content</label>
+                    <label><input type="checkbox" name="improve" value="navigation"> Navigation</label>
+                    <label><input type="checkbox" name="improve" value="loading-speed"> Loading Speed</label>
+                    <label><input type="checkbox" name="improve" value="mobile"> Mobile View</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="comments">Comments / Suggestions</label>
+                <textarea id="comments" name="comments" placeholder="Share your thoughts here..."></textarea>
+            </div>
+
+            <p id="feedbackMessage" class="feedback-message" aria-live="polite"></p>
+            <button type="submit" class="submit-btn">Submit Feedback</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="settings.js"></script>
+</body>
+</html>

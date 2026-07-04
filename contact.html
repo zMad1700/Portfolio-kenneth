@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Kenneth Lance Jorolan</title>
+<link rel="stylesheet" href="style.css">
+<script src="auth.js" defer></script>
+</head>
+<body>
+
+<nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="contact.html" class="active" aria-current="page">Contact</a>
+    <a href="feedback.html">Feedback</a>
+    <button id="logoutButton" class="nav-logout" type="button">Logout</button>
+    <button id="registeredListButton" class="registered-list-toggle" type="button" aria-label="View registered users">&#128101;</button>
+    <div class="settings-menu">
+        <button class="settings-toggle" type="button" aria-label="Open settings" aria-expanded="false">&#9881;</button>
+        <div class="settings-panel">
+            <label class="settings-row">
+                <span>Dark Mode</span>
+                <input type="checkbox" id="darkModeToggle" checked>
+            </label>
+            <div class="settings-group">
+                <span class="settings-title">Change Color</span>
+                <div class="color-options">
+                    <button type="button" class="color-choice purple active" data-theme="purple" aria-label="Purple theme"></button>
+                    <button type="button" class="color-choice blue" data-theme="blue" aria-label="Blue theme"></button>
+                    <button type="button" class="color-choice pink" data-theme="pink" aria-label="Pink theme"></button>
+                    <button type="button" class="color-choice green" data-theme="green" aria-label="Green theme"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+
+    <div class="page-hero">
+        <h1 class="page-hero-title">Contact</h1>
+        <p class="page-hero-sub">Get in touch with me</p>
+    </div>
+
+    <div class="card">
+
+        <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+                <div class="contact-label">Phone</div>
+                <a class="contact-value contact-link" href="tel:09100316685">09100316685</a>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+                <div class="contact-label">Email</div>
+                <a class="contact-value contact-link" href="mailto:kennethjorolan@g.cjc.edu.ph">kennethjorolan@g.cjc.edu.ph</a>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+                <div class="contact-label">Location</div>
+                <div class="contact-value">Digos City, Davao del Sur</div>
+            </div>
+        </div>
+
+        <div class="contact-map embed-wrap">
+            <iframe
+                title="Digos City map"
+                src="https://www.google.com/maps?q=Digos%20City%2C%20Davao%20del%20Sur&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="settings.js"></script>
+</body>
+</html>

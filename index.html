@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kenneth Lance Jorolan — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script src="auth.js" defer></script>
+</head>
+<body>
+
+<nav aria-label="Main navigation">
+    <a href="index.html" class="active" aria-current="page">Home</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="contact.html">Contact</a>
+    <a href="feedback.html">Feedback</a>
+    <button id="logoutButton" class="nav-logout" type="button">Logout</button>
+    <button id="registeredListButton" class="registered-list-toggle" type="button" aria-label="View registered users">&#128101;</button>
+    <div class="settings-menu">
+        <button class="settings-toggle" type="button" aria-label="Open settings" aria-expanded="false">&#9881;</button>
+        <div class="settings-panel">
+            <label class="settings-row">
+                <span>Dark Mode</span>
+                <input type="checkbox" id="darkModeToggle" checked>
+            </label>
+            <div class="settings-group">
+                <span class="settings-title">Change Color</span>
+                <div class="color-options">
+                    <button type="button" class="color-choice purple active" data-theme="purple" aria-label="Purple theme"></button>
+                    <button type="button" class="color-choice blue" data-theme="blue" aria-label="Blue theme"></button>
+                    <button type="button" class="color-choice pink" data-theme="pink" aria-label="Pink theme"></button>
+                    <button type="button" class="color-choice green" data-theme="green" aria-label="Green theme"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+
+    <div class="hero">
+        <h1 class="hero-name">Kenneth Lance Jorolan</h1>
+        <p class="hero-sub">BSIT Student &nbsp;·&nbsp; Future Web Developer</p>
+        <a href="#profile-picture" class="profile-link" aria-label="View larger profile picture">
+            <img src="images/Lance7.jpg" alt="Kenneth Lance Jorolan" class="profile-img">
+        </a>
+    </div>
+
+    <div class="card">
+
+        <div class="section">
+            <h2 class="section-label">About Me</h2>
+            <p class="about-text">
+                I am a Bachelor of Science in Information Technology student who is
+                passionate about web development and technology. I enjoy creating
+                websites and learning new programming skills.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2 class="section-label">Career Objective</h2>
+            <p class="about-text">
+                To develop my skills in web development and information technology,
+                gain practical experience, and become a reliable web developer who
+                can create useful and user-friendly digital solutions.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2 class="section-label">Technical Skills</h2>
+            <div class="table-wrap">
+                <table class="skills-table">
+                    <tr>
+                        <th>Skill</th>
+                        <th>Level</th>
+                    </tr>
+                    <tr>
+                        <td>HTML</td>
+                        <td><span class="level-badge intermediate">Intermediate</span></td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td><span class="level-badge intermediate">Intermediate</span></td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td><span class="level-badge beginner">Beginner</span></td>
+                    </tr>
+                    <tr>
+                        <td>PHP</td>
+                        <td><span class="level-badge beginner">Beginner</span></td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-label">Hobbies</h2>
+            <ul class="school-list">
+                <li><span class="glow-dot"></span>Exploring new technologies</li>
+                <li><span class="glow-dot"></span>Designing simple websites</li>
+                <li><span class="glow-dot"></span>Watching tutorials and learning online</li>
+                <li><span class="glow-dot"></span>Playing online games</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2 class="section-label">Educational Background</h2>
+            <ul class="school-list">
+                <li><span class="glow-dot"></span>Don Mariano Elementary School</li>
+                <li><span class="glow-dot"></span>Digos City National High School</li>
+                <li><span class="glow-dot"></span>Cor Jesu College</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2 class="section-label">Introduction Video</h2>
+            <div class="video-wrap">
+                <video controls preload="metadata">
+                    <source src="videos/introduction.mp4" type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+            </div>
+        </div>
+
+        <div class="section" id="gallery">
+            <h2 class="section-label">Gallery</h2>
+            <div class="gallery-grid">
+                <a href="#gallery-1" class="gallery-slot">
+                    <img src="images/Lance1.jpg" alt="Gallery image 1" loading="lazy">
+                </a>
+                <a href="#gallery-2" class="gallery-slot">
+                    <img src="images/Lance2.jpg" alt="Gallery image 2" loading="lazy">
+                </a>
+                <a href="#gallery-3" class="gallery-slot">
+                    <img src="images/Lance3.jpg" alt="Gallery image 3" loading="lazy">
+                </a>
+                <a href="#gallery-4" class="gallery-slot">
+                    <img src="images/Lance4.jpg" alt="Gallery image 4" loading="lazy">
+                </a>
+                <a href="#gallery-5" class="gallery-slot">
+                    <img src="images/Lance5.jpg" alt="Gallery image 5" loading="lazy">
+                </a>
+                <a href="#gallery-6" class="gallery-slot">
+                    <img src="images/Lance6.jpg" alt="Gallery image 6" loading="lazy">
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<div id="profile-picture" class="image-modal">
+    <a href="#" class="image-modal-close" aria-label="Close picture">&times;</a>
+    <img src="images/Lance7.jpg" alt="Kenneth Lance Jorolan">
+</div>
+
+<div id="gallery-1" class="image-modal">
+    <a href="#gallery" class="image-modal-close" aria-label="Close image">&times;</a>
+    <img src="images/Lance1.jpg" alt="Gallery image 1">
+</div>
+
+<div id="gallery-2" class="image-modal">
+    <a href="#gallery" class="image-modal-close" aria-label="Close image">&times;</a>
+    <img src="images/Lance2.jpg" alt="Gallery image 2">
+</div>
+
+<div id="gallery-3" class="image-modal">
+    <a href="#gallery" class="image-modal-close" aria-label="Close image">&times;</a>
+    <img src="images/Lance3.jpg" alt="Gallery image 3">
+</div>
+
+<div id="gallery-4" class="image-modal">
+    <a href="#gallery" class="image-modal-close" aria-label="Close image">&times;</a>
+    <img src="images/Lance4.jpg" alt="Gallery image 4">
+</div>
+
+<div id="gallery-5" class="image-modal">
+    <a href="#gallery" class="image-modal-close" aria-label="Close image">&times;</a>
+    <img src="images/Lance5.jpg" alt="Gallery image 5">
+</div>
+
+<div id="gallery-6" class="image-modal">
+    <a href="#gallery" class="image-modal-close" aria-label="Close image">&times;</a>
+    <img src="images/Lance6.jpg" alt="Gallery image 6">
+</div>
+
+<script src="settings.js"></script>
+</body>
+</html>
